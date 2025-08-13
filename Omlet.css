@@ -1,0 +1,133 @@
+* {margin: 0;
+padding: 0;
+}
+html { background-color: hsl(30, 54%, 90%);
+}
+div { max-width: 900px;
+margin: 80px auto;
+background-color: white;
+border-radius: 15px;
+}
+header { margin: 0 50px 30px;
+    color: hsl(30, 10%, 34%);
+    line-height: 1.6;
+}
+p {
+font-family: 'Outfit', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+img { max-width: 800px;
+margin: 50px auto 20px auto;
+border-radius: 15px;
+}
+.first {font-size: 40px;
+margin: 0 auto 30px auto; ;
+color: hsl(24, 5%, 18%);
+font-weight: 400;
+font-family: 'Young Serif', sans-serif;
+}
+
+.second {
+color: hsl(332, 51%, 32%);
+margin: 0 0 20px 20px ;
+padding-top: 20px;
+font-size: 25px;
+}
+.preparation { 
+font-family: 'Outfit', sans-serif;
+background-color: hsl(330, 100%, 98%);
+max-width: 800px; 
+margin: 0 auto;
+border-radius: 15px;
+list-style-position: inside;
+text-align: justify;
+line-height: 1.6;
+color: hsl(30, 10%, 34%);
+}
+.ul1 { margin-left: 30px;
+padding-bottom: 20px;
+}
+.ul1 li::marker { color: hsl(332, 51%, 32%);}
+
+.ingredients {
+max-width: 800px;
+margin: 40px auto;
+text-align: left;
+line-height: 1.6;
+font-size: 25px;
+color: hsl(14, 45%, 36%);
+border-bottom: 2px solid #ccc;
+padding-bottom: 40px;
+}
+.ul2 {
+color: hsl(30, 10%, 34%);
+font-size: 16px;
+list-style-position: inside;
+font-family: 'Outfit', sans-serif;
+}
+.ul2 li::marker {
+    color: hsl(332, 51%, 32%);
+}
+.instructions { 
+max-width: 800px;
+margin: 20px auto; 
+line-height: 1.6;
+font-size: 25px;
+color: hsl(14, 45%, 36%);
+text-align: left;
+border-bottom: 2px solid #ccc;
+padding-bottom: 40px;
+}
+.ul3 {
+font-family: 'Outfit', sans-serif;
+font-size: 16px;
+color: hsl(30, 10%, 34%);
+list-style-position: outside;
+text-align: justify;
+list-style-type: decimal;
+max-width: 750px;
+margin: 0 auto;
+}
+.ul3 li {
+    padding-left: 10px;
+     text-align: justify;  
+   }
+.ul3 li::marker {
+    color: hsl(332, 51%, 32%);
+    font-weight: 600;
+}
+
+.nutrition {
+color: hsl(30, 10%, 34%);
+max-width: 800px;
+margin: 0 auto;
+padding-bottom: 30px;
+}
+.nutri {
+font-size: 30px;
+font-weight: 600;
+color: hsl(14, 45%, 36%);
+margin: 30px 0;
+}
+table { 
+    font-family: 'Outfit', sans-serif;
+width: 100%;
+border-collapse: collapse;
+margin-top: 1em;
+}
+td { 
+padding: 20px 0 21px 30px;
+}
+.bold { 
+font-weight: 700;
+color: hsl(14, 45%, 36%);
+}
+.border {
+border-top: 2px solid #ccc;
+}
+
+
+
+
+
